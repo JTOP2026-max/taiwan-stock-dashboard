@@ -1,19 +1,9 @@
 {
-  "updated": "2026-11-28 00:47",
+  "updated": "2026-11-30 16:41",
   "trackingStart": "2026-08-18",
   "count": 18,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-009817-2026-11-26-0.00000000-0.33000000",
-      "market": "TWSE",
-      "code": "009817",
-      "name": "國泰日本不動產",
-      "exDate": "2026-11-26",
-      "stockRatio": 0.0,
-      "cashDividend": 0.33,
-      "type": "息"
-    },
     {
       "id": "TWSE-2543-2026-11-30-0.00000000-0.50000000",
       "market": "TWSE",
@@ -162,6 +152,16 @@
       "exDate": "2026-12-17",
       "stockRatio": 0.0,
       "cashDividend": 0.090146,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-8070-2026-12-17-0.00000000-0.80000000",
+      "market": "TWSE",
+      "code": "8070",
+      "name": "長華*",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 0.8,
       "type": "息"
     },
     {

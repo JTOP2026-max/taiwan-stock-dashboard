@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28 00:47",
-  "count": 1367,
+  "updated": "2026-11-30 16:41",
+  "count": 1368,
   "errors": [],
   "events": [
     {
@@ -1760,17 +1760,6 @@
       "cash": 0.0,
       "stock": 0.0,
       "title": "股利政策：現金 0.00 元/股、股票 0.00 元/股",
-      "status": "董事會決議",
-      "source": "TWSE t187ap45_L"
-    },
-    {
-      "kind": "dividend_policy",
-      "code": "6994",
-      "name": "富威電力",
-      "date": "2026-03-03",
-      "cash": 3.0,
-      "stock": 0.0,
-      "title": "股利政策：現金 3.00 元/股、股票 0.00 元/股",
       "status": "董事會決議",
       "source": "TWSE t187ap45_L"
     },
@@ -12700,6 +12689,17 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "kind": "dividend_policy",
+      "code": "6994",
+      "name": "富威電力",
+      "date": "2026-11-24",
+      "cash": 0.6067,
+      "stock": 0.0,
+      "title": "股利政策：現金 0.61 元/股、股票 0.00 元/股",
+      "status": "董事會決議",
+      "source": "TWSE t187ap45_L"
+    },
+    {
       "id": "TWSE-MOPS-7765-conference-2026-11-24-512528cc69",
       "kind": "conference",
       "code": "7765",
@@ -13088,17 +13088,6 @@
       "published": "2026-11-25",
       "title": "本公司擬向臺灣證券交易所申請延長改列上市前\r\n現金增資股票上市買賣開始期限",
       "source": "TWSE t187ap04_L"
-    },
-    {
-      "id": "EV-TWSE-009817-2026-11-26-0.00000000-0.33000000",
-      "kind": "dividend",
-      "code": "009817",
-      "name": "國泰日本不動產",
-      "date": "2026-11-26",
-      "cash": 0.33,
-      "stock": 0.0,
-      "title": "除權息：現金 0.33 元/股、配股率 0.00%",
-      "source": "TWSE"
     },
     {
       "id": "TWSE-MOPS-1104-conference-2026-11-26-9b629440b3",
@@ -14041,6 +14030,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-2376-conference-2026-11-28-a320e25329",
+      "kind": "conference",
+      "code": "2376",
+      "name": "技嘉",
+      "date": "2026-11-28",
+      "published": "2026-11-29",
+      "title": "澄清115/11/28經濟日報A3版報導",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-2330-conference-2026-11-30-320eaaa4de",
       "kind": "conference",
       "code": "2330",
@@ -14673,6 +14672,17 @@
       "cash": 0.090146,
       "stock": 0.0,
       "title": "除權息：現金 0.09 元/股、配股率 0.00%",
+      "source": "TWSE"
+    },
+    {
+      "id": "EV-TWSE-8070-2026-12-17-0.00000000-0.80000000",
+      "kind": "dividend",
+      "code": "8070",
+      "name": "長華*",
+      "date": "2026-12-17",
+      "cash": 0.8,
+      "stock": 0.0,
+      "title": "除權息：現金 0.80 元/股、配股率 0.00%",
       "source": "TWSE"
     },
     {
