@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-03 15:44",
+  "updated": "2026-12-04 09:12",
   "trackingStart": "2026-08-18",
   "count": 21,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-00939-2026-12-01-0.00000000-0.15000000",
-      "market": "TWSE",
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "exDate": "2026-12-01",
-      "stockRatio": 0.0,
-      "cashDividend": 0.15,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-00984D-2026-12-01-0.00000000-0.08500000",
-      "market": "TWSE",
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "exDate": "2026-12-01",
-      "stockRatio": 0.0,
-      "cashDividend": 0.085,
-      "type": "息"
-    },
     {
       "id": "TWSE-00406A-2026-12-02-0.00000000-0.13800000",
       "market": "TWSE",
@@ -105,6 +85,16 @@
       "type": "息"
     },
     {
+      "id": "TWSE-00400A-2026-12-08-0.00000000-0.06000000",
+      "market": "TWSE",
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "exDate": "2026-12-08",
+      "stockRatio": 0.0,
+      "cashDividend": 0.06,
+      "type": "息"
+    },
+    {
       "id": "TWSE-4414-2026-12-08-0.00000000-0.00915000",
       "market": "TWSE",
       "code": "4414",
@@ -182,6 +172,16 @@
       "exDate": "2026-12-17",
       "stockRatio": 0.0,
       "cashDividend": 0.090146,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-3040-2026-12-17-0.00000000-3.50000000",
+      "market": "TWSE",
+      "code": "3040",
+      "name": "遠見",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 3.5,
       "type": "息"
     },
     {
