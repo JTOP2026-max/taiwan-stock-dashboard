@@ -1,69 +1,9 @@
 {
-  "updated": "2026-12-07 16:32",
+  "updated": "2026-12-08 03:52",
   "trackingStart": "2026-08-18",
-  "count": 21,
+  "count": 16,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-00406A-2026-12-02-0.00000000-0.13800000",
-      "market": "TWSE",
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "exDate": "2026-12-02",
-      "stockRatio": 0.0,
-      "cashDividend": 0.138,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-00946-2026-12-03-0.00000000-0.05800000",
-      "market": "TWSE",
-      "code": "00946",
-      "name": "群益科技高息成長",
-      "exDate": "2026-12-03",
-      "stockRatio": 0.0,
-      "cashDividend": 0.058,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-00953B-2026-12-03-0.00000000-0.06700000",
-      "market": "TWSE",
-      "code": "00953B",
-      "name": "群益優選非投等債",
-      "exDate": "2026-12-03",
-      "stockRatio": 0.0,
-      "cashDividend": 0.067,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-00985B-2026-12-03-0.00000000-0.05300000",
-      "market": "TWSE",
-      "code": "00985B",
-      "name": "群益ESG投等債0-5",
-      "exDate": "2026-12-03",
-      "stockRatio": 0.0,
-      "cashDividend": 0.053,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-020038-2026-12-03-0.00000000-0.49100000",
-      "market": "TWSE",
-      "code": "020038",
-      "name": "元大ESG配息N",
-      "exDate": "2026-12-03",
-      "stockRatio": 0.0,
-      "cashDividend": 0.491,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-1437-2026-12-03-0.00000000-0.62465200",
-      "market": "TWSE",
-      "code": "1437",
-      "name": "勤益控",
-      "exDate": "2026-12-03",
-      "stockRatio": 0.0,
-      "cashDividend": 0.624652,
-      "type": "息"
-    },
     {
       "id": "TWSE-3701-2026-12-04-0.00000000-0.19989200",
       "market": "TWSE",
@@ -202,6 +142,16 @@
       "exDate": "2026-12-21",
       "stockRatio": 0.0,
       "cashDividend": 1.8,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-5306-2026-12-21-0.00000000-1.24776200",
+      "market": "TWSE",
+      "code": "5306",
+      "name": "桂盟",
+      "exDate": "2026-12-21",
+      "stockRatio": 0.0,
+      "cashDividend": 1.247762,
       "type": "息"
     },
     {
