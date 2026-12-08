@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-08 03:52",
+  "updated": "2026-12-08 19:00",
   "trackingStart": "2026-08-18",
-  "count": 16,
+  "count": 15,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-3701-2026-12-04-0.00000000-0.19989200",
-      "market": "TWSE",
-      "code": "3701",
-      "name": "大眾控",
-      "exDate": "2026-12-04",
-      "stockRatio": 0.0,
-      "cashDividend": 0.199892,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-7780-2026-12-04-0.00000000-0.14137200",
-      "market": "TWSE",
-      "code": "7780",
-      "name": "大研生醫*",
-      "exDate": "2026-12-04",
-      "stockRatio": 0.0,
-      "cashDividend": 0.141372,
-      "type": "息"
-    },
     {
       "id": "TWSE-00400A-2026-12-08-0.00000000-0.06000000",
       "market": "TWSE",
@@ -62,6 +42,16 @@
       "exDate": "2026-12-08",
       "stockRatio": 0.0,
       "cashDividend": 2.3,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00940-2026-12-10-0.00000000-0.06000000",
+      "market": "TWSE",
+      "code": "00940",
+      "name": "元大台灣價值高息",
+      "exDate": "2026-12-10",
+      "stockRatio": 0.0,
+      "cashDividend": 0.06,
       "type": "息"
     },
     {
