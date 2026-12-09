@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-09 06:04:15",
+  "updated": "2026-12-09 14:46:44",
   "source": "CNN Fear & Greed",
   "records": [
-    {
-      "date": "2025-12-08",
-      "score": 40.77,
-      "rating": "fear"
-    },
     {
       "date": "2025-12-09",
       "score": 40.94,
@@ -1259,7 +1254,12 @@
     },
     {
       "date": "2026-12-08",
-      "score": 30.69,
+      "score": 30.63,
+      "rating": "fear"
+    },
+    {
+      "date": "2026-12-09",
+      "score": 30.63,
       "rating": "fear"
     }
   ]
