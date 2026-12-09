@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09 02:43",
+  "updated": "2026-12-09 19:40",
   "trackingStart": "2026-08-18",
-  "count": 15,
+  "count": 19,
   "errors": [],
   "actions": [
     {
@@ -95,6 +95,26 @@
       "type": "息"
     },
     {
+      "id": "TWSE-00921-2026-12-16-0.00000000-0.80000000",
+      "market": "TWSE",
+      "code": "00921",
+      "name": "兆豐龍頭等權重",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.8,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00943-2026-12-16-0.00000000-0.22000000",
+      "market": "TWSE",
+      "code": "00943",
+      "name": "兆豐電子高息等權",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.22,
+      "type": "息"
+    },
+    {
       "id": "TWSE-01010T-2026-12-17-0.00000000-0.09014600",
       "market": "TWSE",
       "code": "01010T",
@@ -142,6 +162,26 @@
       "exDate": "2026-12-21",
       "stockRatio": 0.0,
       "cashDividend": 1.247762,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-2474-2026-12-23-0.00000000-3.32143500",
+      "market": "TWSE",
+      "code": "2474",
+      "name": "可成",
+      "exDate": "2026-12-23",
+      "stockRatio": 0.0,
+      "cashDividend": 3.321435,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-2753-2026-12-23-0.00000000-4.95238000",
+      "market": "TWSE",
+      "code": "2753",
+      "name": "八方雲集",
+      "exDate": "2026-12-23",
+      "stockRatio": 0.0,
+      "cashDividend": 4.95238,
       "type": "息"
     },
     {
