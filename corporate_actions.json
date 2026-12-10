@@ -1,49 +1,9 @@
 {
-  "updated": "2026-12-10 05:17",
+  "updated": "2026-12-10 22:34",
   "trackingStart": "2026-08-18",
-  "count": 19,
+  "count": 17,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-00400A-2026-12-08-0.00000000-0.06000000",
-      "market": "TWSE",
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "exDate": "2026-12-08",
-      "stockRatio": 0.0,
-      "cashDividend": 0.06,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-4414-2026-12-08-0.00000000-0.00915000",
-      "market": "TWSE",
-      "code": "4414",
-      "name": "如興",
-      "exDate": "2026-12-08",
-      "stockRatio": 0.0,
-      "cashDividend": 0.00915,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-4912-2026-12-08-0.00000000-1.00000000",
-      "market": "TWSE",
-      "code": "4912",
-      "name": "聯德控股-KY",
-      "exDate": "2026-12-08",
-      "stockRatio": 0.0,
-      "cashDividend": 1.0,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-6277-2026-12-08-0.00000000-2.30000000",
-      "market": "TWSE",
-      "code": "6277",
-      "name": "宏正",
-      "exDate": "2026-12-08",
-      "stockRatio": 0.0,
-      "cashDividend": 2.3,
-      "type": "息"
-    },
     {
       "id": "TWSE-00940-2026-12-10-0.00000000-0.06000000",
       "market": "TWSE",
@@ -92,6 +52,16 @@
       "exDate": "2026-12-11",
       "stockRatio": 0.0,
       "cashDividend": 0.6067,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00401A-2026-12-14-0.00000000-0.13300000",
+      "market": "TWSE",
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "exDate": "2026-12-14",
+      "stockRatio": 0.0,
+      "cashDividend": 0.133,
       "type": "息"
     },
     {
@@ -192,6 +162,16 @@
       "exDate": "2026-12-30",
       "stockRatio": 0.0,
       "cashDividend": 1.9,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-7631-2026-12-30-0.00000000-1.98655200",
+      "market": "TWSE",
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "exDate": "2026-12-30",
+      "stockRatio": 0.0,
+      "cashDividend": 1.986552,
       "type": "息"
     }
   ]
