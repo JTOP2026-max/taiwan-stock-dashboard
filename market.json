@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10 18:26:39",
+  "updated": "2026-12-11 11:50:54",
   "core": {
     "idx": 38880.12,
     "chg": 246.83,
@@ -11,30 +11,29 @@
     "basis": null
   },
   "inst": {
-    "total": -74.92288798,
+    "total": -69.13746478,
     "foreign": 0.0,
-    "trust": 12.64049788,
+    "trust": 18.42592108,
     "dealer": -87.56338586
   },
   "pc": {
     "trade": 0.8772,
-    "oi": 0.5483,
-    "date": "2026-12-10"
+    "oi": 0.5483
   },
   "breadth": {
     "up": 1092,
     "down": 183
   },
-  "taiwanSentiment": 63,
+  "taiwanSentiment": 42,
   "cnnFearGreed": {
-    "score": 28.8285714285714,
-    "rating": "fear",
-    "timestamp": "2026-12-10T10:07:46+00:00",
+    "score": 24.1142857142857,
+    "rating": "extreme fear",
+    "timestamp": "2026-12-10T23:59:49+00:00",
     "previousClose": 28.8285714285714,
     "previousWeek": 41.9428571428571,
     "previousMonth": 37.3714285714286
   },
-  "fearGreed": 28.8285714285714,
+  "fearGreed": 24.1142857142857,
   "sources": {
     "twse": true,
     "institutions": true,
