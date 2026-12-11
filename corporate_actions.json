@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11 07:01",
+  "updated": "2026-12-11 23:22",
   "trackingStart": "2026-08-18",
-  "count": 17,
+  "count": 20,
   "errors": [],
   "actions": [
     {
@@ -62,6 +62,36 @@
       "exDate": "2026-12-14",
       "stockRatio": 0.0,
       "cashDividend": 0.133,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00936-2026-12-15-0.00000000-0.12000000",
+      "market": "TWSE",
+      "code": "00936",
+      "name": "台新永續高息中小",
+      "exDate": "2026-12-15",
+      "stockRatio": 0.0,
+      "cashDividend": 0.12,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00962-2026-12-15-0.00000000-0.02000000",
+      "market": "TWSE",
+      "code": "00962",
+      "name": "台新AI優息動能",
+      "exDate": "2026-12-15",
+      "stockRatio": 0.0,
+      "cashDividend": 0.02,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00881-2026-12-16-0.00000000-1.35000000",
+      "market": "TWSE",
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 1.35,
       "type": "息"
     },
     {
