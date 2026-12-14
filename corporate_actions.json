@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-12 07:41",
+  "updated": "2026-12-14 22:29",
   "trackingStart": "2026-08-18",
-  "count": 20,
+  "count": 43,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-00940-2026-12-10-0.00000000-0.06000000",
-      "market": "TWSE",
-      "code": "00940",
-      "name": "元大台灣價值高息",
-      "exDate": "2026-12-10",
-      "stockRatio": 0.0,
-      "cashDividend": 0.06,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-2330-2026-12-10-0.00000000-7.00000100",
-      "market": "TWSE",
-      "code": "2330",
-      "name": "台積電",
-      "exDate": "2026-12-10",
-      "stockRatio": 0.0,
-      "cashDividend": 7.000001,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-6438-2026-12-10-0.00000000-3.00000000",
-      "market": "TWSE",
-      "code": "6438",
-      "name": "迅得",
-      "exDate": "2026-12-10",
-      "stockRatio": 0.0,
-      "cashDividend": 3.0,
-      "type": "息"
-    },
     {
       "id": "TWSE-2236-2026-12-11-0.02416742-0.38667800",
       "market": "TWSE",
@@ -85,6 +55,26 @@
       "type": "息"
     },
     {
+      "id": "TWSE-00404A-2026-12-16-0.00000000-0.30000000",
+      "market": "TWSE",
+      "code": "00404A",
+      "name": "主動聯博動能50",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.3,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00730-2026-12-16-0.00000000-0.12000000",
+      "market": "TWSE",
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.12,
+      "type": "息"
+    },
+    {
       "id": "TWSE-00881-2026-12-16-0.00000000-1.35000000",
       "market": "TWSE",
       "code": "00881",
@@ -92,6 +82,46 @@
       "exDate": "2026-12-16",
       "stockRatio": 0.0,
       "cashDividend": 1.35,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00896-2026-12-16-0.00000000-0.30000000",
+      "market": "TWSE",
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.3,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00900-2026-12-16-0.00000000-0.12500000",
+      "market": "TWSE",
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.125,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00915-2026-12-16-0.00000000-0.60000000",
+      "market": "TWSE",
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.6,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00919-2026-12-16-0.00000000-1.25000000",
+      "market": "TWSE",
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 1.25,
       "type": "息"
     },
     {
@@ -105,6 +135,26 @@
       "type": "息"
     },
     {
+      "id": "TWSE-00926-2026-12-16-0.00000000-1.90000000",
+      "market": "TWSE",
+      "code": "00926",
+      "name": "凱基全球菁英55",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 1.9,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00934-2026-12-16-0.00000000-0.40000000",
+      "market": "TWSE",
+      "code": "00934",
+      "name": "中信成長高股息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.4,
+      "type": "息"
+    },
+    {
       "id": "TWSE-00943-2026-12-16-0.00000000-0.22000000",
       "market": "TWSE",
       "code": "00943",
@@ -112,6 +162,176 @@
       "exDate": "2026-12-16",
       "stockRatio": 0.0,
       "cashDividend": 0.22,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00944-2026-12-16-0.00000000-0.10900000",
+      "market": "TWSE",
+      "code": "00944",
+      "name": "野村趨勢動能高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.109,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00945B-2026-12-16-0.00000000-0.09700000",
+      "market": "TWSE",
+      "code": "00945B",
+      "name": "凱基美國非投等債",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.097,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00952-2026-12-16-0.00000000-0.12000000",
+      "market": "TWSE",
+      "code": "00952",
+      "name": "凱基台灣AI50",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.12,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00961-2026-12-16-0.00000000-0.06000000",
+      "market": "TWSE",
+      "code": "00961",
+      "name": "FT臺灣永續高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.06,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00963-2026-12-16-0.00000000-0.10000000",
+      "market": "TWSE",
+      "code": "00963",
+      "name": "中信全球高股息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.1,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00964-2026-12-16-0.00000000-0.08000000",
+      "market": "TWSE",
+      "code": "00964",
+      "name": "中信亞太高股息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.08,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00971-2026-12-16-0.00000000-1.00000000",
+      "market": "TWSE",
+      "code": "00971",
+      "name": "野村美國研發龍頭",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 1.0,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00972-2026-12-16-0.00000000-0.22000000",
+      "market": "TWSE",
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.22,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-009802-2026-12-16-0.00000000-0.18900000",
+      "market": "TWSE",
+      "code": "009802",
+      "name": "富邦旗艦50",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.189,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-009803-2026-12-16-0.00000000-0.19000000",
+      "market": "TWSE",
+      "code": "009803",
+      "name": "玉山市值動能50",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.19,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-009809-2026-12-16-0.00000000-0.21500000",
+      "market": "TWSE",
+      "code": "009809",
+      "name": "富邦淨零ESG50",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.215,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00981A-2026-12-16-0.00000000-0.16000000",
+      "market": "TWSE",
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.16,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00981T-2026-12-16-0.00000000-0.08200000",
+      "market": "TWSE",
+      "code": "00981T",
+      "name": "平衡凱基雙核收息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.082,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00982D-2026-12-16-0.00000000-0.05200000",
+      "market": "TWSE",
+      "code": "00982D",
+      "name": "主動富邦動態入息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.052,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00983D-2026-12-16-0.00000000-0.06100000",
+      "market": "TWSE",
+      "code": "00983D",
+      "name": "主動富邦複合收益",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.061,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00991B-2026-12-16-0.00000000-0.07400000",
+      "market": "TWSE",
+      "code": "00991B",
+      "name": "貝萊德A級公司債",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.074,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00999A-2026-12-16-0.00000000-0.13200000",
+      "market": "TWSE",
+      "code": "00999A",
+      "name": "主動野村臺灣高息",
+      "exDate": "2026-12-16",
+      "stockRatio": 0.0,
+      "cashDividend": 0.132,
       "type": "息"
     },
     {
@@ -192,6 +412,16 @@
       "exDate": "2026-12-30",
       "stockRatio": 0.0,
       "cashDividend": 1.9,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-2247-2026-12-30-0.00000000-5.00000000",
+      "market": "TWSE",
+      "code": "2247",
+      "name": "汎德永業",
+      "exDate": "2026-12-30",
+      "stockRatio": 0.0,
+      "cashDividend": 5.0,
       "type": "息"
     },
     {
