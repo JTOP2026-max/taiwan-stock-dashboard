@@ -1,29 +1,9 @@
 {
-  "updated": "2026-12-15 10:04",
+  "updated": "2026-12-16 03:38",
   "trackingStart": "2026-08-18",
-  "count": 43,
+  "count": 46,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-2236-2026-12-11-0.02416742-0.38667800",
-      "market": "TWSE",
-      "code": "2236",
-      "name": "百達-KY",
-      "exDate": "2026-12-11",
-      "stockRatio": 0.02416742,
-      "cashDividend": 0.386678,
-      "type": "權息"
-    },
-    {
-      "id": "TWSE-6994-2026-12-11-0.00000000-0.60670000",
-      "market": "TWSE",
-      "code": "6994",
-      "name": "富威電力",
-      "exDate": "2026-12-11",
-      "stockRatio": 0.0,
-      "cashDividend": 0.6067,
-      "type": "息"
-    },
     {
       "id": "TWSE-00401A-2026-12-14-0.00000000-0.13300000",
       "market": "TWSE",
@@ -335,6 +315,46 @@
       "type": "息"
     },
     {
+      "id": "TWSE-00710B-2026-12-17-0.00000000-0.39000000",
+      "market": "TWSE",
+      "code": "00710B",
+      "name": "復華彭博非投等債",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 0.39,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00711B-2026-12-17-0.00000000-0.20000000",
+      "market": "TWSE",
+      "code": "00711B",
+      "name": "復華彭博新興債",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 0.2,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00712-2026-12-17-0.00000000-0.19500000",
+      "market": "TWSE",
+      "code": "00712",
+      "name": "復華富時不動產",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 0.195,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00929-2026-12-17-0.00000000-0.38000000",
+      "market": "TWSE",
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "exDate": "2026-12-17",
+      "stockRatio": 0.0,
+      "cashDividend": 0.38,
+      "type": "息"
+    },
+    {
       "id": "TWSE-01010T-2026-12-17-0.00000000-0.09014600",
       "market": "TWSE",
       "code": "01010T",
@@ -362,6 +382,16 @@
       "exDate": "2026-12-17",
       "stockRatio": 0.0,
       "cashDividend": 0.8,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00728-2026-12-18-0.00000000-2.70600000",
+      "market": "TWSE",
+      "code": "00728",
+      "name": "第一金工業30",
+      "exDate": "2026-12-18",
+      "stockRatio": 0.0,
+      "cashDividend": 2.706,
       "type": "息"
     },
     {
