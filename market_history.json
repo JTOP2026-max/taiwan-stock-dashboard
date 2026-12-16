@@ -3888,8 +3888,9 @@
         "dealer": 34.30408264
       },
       "pc": {
-        "trade": null,
-        "oi": null
+        "trade": 0.9318,
+        "oi": 0.3366,
+        "date": "2026-12-16"
       },
       "breadth": {
         "up": 861,
@@ -3908,7 +3909,7 @@
       "sources": {
         "twse": true,
         "institutions": true,
-        "taifexPC": false,
+        "taifexPC": true,
         "taifexFutures": false,
         "cnnFearGreed": true
       }
