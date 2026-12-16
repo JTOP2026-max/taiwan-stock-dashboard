@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 03:38",
-  "count": 1358,
+  "updated": "2026-12-16 10:27",
+  "count": 1417,
   "errors": [],
   "events": [
     {
@@ -13421,6 +13421,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-3593-capital_reduction-2026-12-14-0fdcef5261",
+      "kind": "capital_reduction",
+      "code": "3593",
+      "name": "力銘",
+      "date": "2026-12-14",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議115年第1次私募普通股訂價相關事宜",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-3703-capital_increase-2026-12-14-09fcef35b6",
       "kind": "capital_increase",
       "code": "3703",
@@ -13543,6 +13553,46 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-1301-capital_reduction-2026-12-15-8e59fada19",
+      "kind": "capital_reduction",
+      "code": "1301",
+      "name": "台塑",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議發行無擔保普通公司債",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-1460-capital_increase-2026-12-15-af5afe182f",
+      "kind": "capital_increase",
+      "code": "1460",
+      "name": "宏遠",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司宏遠美國控股有限公司Everest USA Holdings,Inc.\r\n公告對單一企業資金貸與餘額達該公開發行公司\r\n最近期財務報表淨值百分之十以上。",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-1460-capital_increase-2026-12-15-06cd2eb6ae",
+      "kind": "capital_increase",
+      "code": "1460",
+      "name": "宏遠",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司宏遠美國控股有限公司Everest USA Holdings,Inc.\r\n公告新增資金貸與金額達新臺幣一千萬元以上且達該公開發行公司\r\n最近期財務報表淨值百分之二以上。",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-1503-capital_reduction-2026-12-15-b7ca121a20",
+      "kind": "capital_reduction",
+      "code": "1503",
+      "name": "士電",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代重要子公司英屬維爾京群島商士林電機國際投資股份有限公司\r\n公告現金減資事宜",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-1711-conference-2026-12-15-3802b827c6",
       "kind": "conference",
       "code": "1711",
@@ -13553,6 +13603,36 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-2101-capital_increase-2026-12-15-bef8326180",
+      "kind": "capital_increase",
+      "code": "2101",
+      "name": "南港",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司-南港國際(股)公司公告資金貸與母公司",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2313-capital_reduction-2026-12-15-27ea99445a",
+      "kind": "capital_reduction",
+      "code": "2313",
+      "name": "華通",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "(補充115/11/5公告)本公司董事會決議發行國內第四次及\r\n第五次無擔保轉換公司債",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2405-conference-2026-12-15-f275cecbfb",
+      "kind": "conference",
+      "code": "2405",
+      "name": "輔信",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "澄清115年12月15日經濟日報&工商時報之新聞內容",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-2413-conference-2026-12-15-c305e975ec",
       "kind": "conference",
       "code": "2413",
@@ -13560,6 +13640,36 @@
       "date": "2026-12-15",
       "published": "2026-12-14",
       "title": "本公司受邀參加中信證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2439-capital_increase-2026-12-15-5d32ac60d8",
+      "kind": "capital_increase",
+      "code": "2439",
+      "name": "美律",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議與致伸科技股份有限公司進行股份\r\n交換案之重大訊息說明記者會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2439-capital_increase-2026-12-15-49971093f2",
+      "kind": "capital_increase",
+      "code": "2439",
+      "name": "美律",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司董事會決議通過與致伸科技股份有限公司進行股份交換案",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2439-capital_reduction-2026-12-15-abb4543f8e",
+      "kind": "capital_reduction",
+      "code": "2439",
+      "name": "美律",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司董事會決議通過辦理增資發行新股作為受讓\r\n致伸科技股份有限公司增資發行新股之對價",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -13613,6 +13723,26 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-2601-capital_increase-2026-12-15-e6c27320fd",
+      "kind": "capital_increase",
+      "code": "2601",
+      "name": "益航",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司新增資金貸與金額達新臺幣一千萬元以上",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2601-capital_increase-2026-12-15-1c6fdff857",
+      "kind": "capital_increase",
+      "code": "2601",
+      "name": "益航",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司擬以所持有之永辰科技股份有限公司公司債\r\n參與聖馬丁國際控股有限公司現金增資",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-2704-conference-2026-12-15-8a7ee52d61",
       "kind": "conference",
       "code": "2704",
@@ -13620,6 +13750,16 @@
       "date": "2026-12-15",
       "published": "2026-12-14",
       "title": "公告本公司召開法說會相關資訊",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2881-capital_increase-2026-12-15-c1f1efae16",
+      "kind": "capital_increase",
+      "code": "2881",
+      "name": "富邦金",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "富邦金控代富邦能源公告參與義和能源股份有限公司現金增資",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -13643,6 +13783,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-3044-capital_increase-2026-12-15-eeab4e3087",
+      "kind": "capital_increase",
+      "code": "3044",
+      "name": "健鼎",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代本公司之子公司J & J Holding Co., Ltd.公告\r\n其新增資金貸與金額達新台幣一千萬以上且達本\r\n公司最近期財務報表淨值百分之二以上。",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-3058-conference-2026-12-15-acdf2829a3",
       "kind": "conference",
       "code": "3058",
@@ -13663,6 +13813,46 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-3149-conference-2026-12-15-e47e83d6e9",
+      "kind": "conference",
+      "code": "3149",
+      "name": "正達",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "澄清115年12月15日媒體報導",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3311-capital_increase-2026-12-15-c55fafb264",
+      "kind": "capital_increase",
+      "code": "3311",
+      "name": "閎暉",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司Fuchi Electronics Co., Ltd.公告，新增資金貸與\r\n金額達新臺幣一千萬元以上且達本公司最近期財務報表\r\n淨值百分之二以上",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3706-capital_increase-2026-12-15-57dc84afe1",
+      "kind": "capital_increase",
+      "code": "3706",
+      "name": "神達",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司MiTAC Information Systems Corp.公告\r\n董事會決議辦理現金增資案",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3706-capital_increase-2026-12-15-8718ed7e0c",
+      "kind": "capital_increase",
+      "code": "3706",
+      "name": "神達",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "代子公司MiTAC Computing Technology Holdings Corp.公告董事會決議增資\r\nMiTAC Information Systems Corp.",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-4137-conference-2026-12-15-88c3f5a54b",
       "kind": "conference",
       "code": "4137",
@@ -13670,6 +13860,16 @@
       "date": "2026-12-15",
       "published": "2026-12-14",
       "title": "公告本公司受邀參加玉山證券舉辦之2026年Q3法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-4562-capital_increase-2026-12-15-a62a0182c5",
+      "kind": "capital_increase",
+      "code": "4562",
+      "name": "穎漢",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司調整115年現金增資認股基準日相關事宜(補充公告每股\r\n發行價格)",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -13683,6 +13883,46 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-4915-capital_increase-2026-12-15-653c297a56",
+      "kind": "capital_increase",
+      "code": "4915",
+      "name": "致伸",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議與美律實業股份有限公司進行股份\r\n交換案之重大訊息說明記者會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-4915-capital_increase-2026-12-15-5c0a732933",
+      "kind": "capital_increase",
+      "code": "4915",
+      "name": "致伸",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司獨立董事對審計委員會及董事會議決事項表示反對\r\n意見",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-4915-capital_reduction-2026-12-15-fc528b0a3c",
+      "kind": "capital_reduction",
+      "code": "4915",
+      "name": "致伸",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司董事會決議通過辦理增資發行新股作為受讓\r\n美律實業股份有限公司增資發行新股之對價",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6139-capital_reduction-2026-12-15-e97edea09e",
+      "kind": "capital_reduction",
+      "code": "6139",
+      "name": "亞翔",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司董事會決議發行國內第五次及第六次無擔保轉換公司債",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-6168-conference-2026-12-15-c9593d6d69",
       "kind": "conference",
       "code": "6168",
@@ -13690,6 +13930,16 @@
       "date": "2026-12-15",
       "published": "2026-12-10",
       "title": "本公司受邀參加群益金鼎證券股份有限公司主辦之線上法說會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6177-capital_increase-2026-12-15-ed77593d5e",
+      "kind": "capital_increase",
+      "code": "6177",
+      "name": "達麗",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "本公司董事會通過對子公司DA LI Properties Arizona LLC增資案",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -13710,6 +13960,86 @@
       "date": "2026-12-15",
       "published": "2026-12-10",
       "title": "本公司受邀參加兆豐金證券舉辦之2026Q4投資論壇",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6885-capital_increase-2026-12-15-5c40470561",
+      "kind": "capital_increase",
+      "code": "6885",
+      "name": "全福生技",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司115年現金增資發行新股認股基準日等相關事\r\n宜",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6994-capital_increase-2026-12-15-02bbd837ce",
+      "kind": "capital_increase",
+      "code": "6994",
+      "name": "富威電力",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會之議決事項，未經審計委員會通過，\r\n而經全體董事三分之二以上同意通過者",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6994-capital_increase-2026-12-15-a64a959149",
+      "kind": "capital_increase",
+      "code": "6994",
+      "name": "富威電力",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "董事會決議召開116年第一次股東臨時會(新增議案)",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-7812-capital_increase-2026-12-15-f129c5773d",
+      "kind": "capital_increase",
+      "code": "7812",
+      "name": "稜研科技*-創",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事長決定限制員工權利新股發行之增資基準日\r\n(變更增資基準日)",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-7827-capital_increase-2026-12-15-5f302965ec",
+      "kind": "capital_increase",
+      "code": "7827",
+      "name": "漢康-KY創",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議取消召開115年第三次股東臨時會相關事宜",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-7827-capital_reduction-2026-12-15-e6e9b5834a",
+      "kind": "capital_reduction",
+      "code": "7827",
+      "name": "漢康-KY創",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議辦理現金增資發行新股",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-7827-capital_reduction-2026-12-15-ca1b7f93fb",
+      "kind": "capital_reduction",
+      "code": "7827",
+      "name": "漢康-KY創",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "公告本公司董事會決議辦理私募普通股",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-9946-capital_reduction-2026-12-15-63b9f9acb8",
+      "kind": "capital_reduction",
+      "code": "9946",
+      "name": "三發地產",
+      "date": "2026-12-15",
+      "published": "2026-12-15",
+      "title": "補充說明本公司於115年11月10日董事會通過公告發行普通公司債",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14031,6 +14361,16 @@
       "source": "TWSE"
     },
     {
+      "id": "TWSE-MOPS-1414-conference-2026-12-16-3ab015fa35",
+      "kind": "conference",
+      "code": "1414",
+      "name": "東和",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司召開法人說明會相關資訊",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-1437-conference-2026-12-16-3d74fb1fd3",
       "kind": "conference",
       "code": "1437",
@@ -14061,6 +14401,76 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-2342-conference-2026-12-16-253a5bdbb1",
+      "kind": "conference",
+      "code": "2342",
+      "name": "茂矽",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告本公司受邀參加台新證券所舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2357-conference-2026-12-16-19f569394f",
+      "kind": "conference",
+      "code": "2357",
+      "name": "華碩",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2380-conference-2026-12-16-8512c27e1c",
+      "kind": "conference",
+      "code": "2380",
+      "name": "虹光",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告本公司召開法人說明會相關訊息",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2455-conference-2026-12-16-df107672db",
+      "kind": "conference",
+      "code": "2455",
+      "name": "全新",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告本公司受邀參加兆豐證券舉辦兆豐證券2026 Q4投資論壇",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2504-conference-2026-12-16-f557940685",
+      "kind": "conference",
+      "code": "2504",
+      "name": "國產",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-2633-conference-2026-12-16-82e8ffbf6c",
+      "kind": "conference",
+      "code": "2633",
+      "name": "台灣高鐵",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告本公司受邀參加115年12月16日凱基證券舉辦之線上法人說明會(電話會議)",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3040-conference-2026-12-16-19f569394f",
+      "kind": "conference",
+      "code": "3040",
+      "name": "遠見",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-3494-conference-2026-12-16-d90a4124d0",
       "kind": "conference",
       "code": "3494",
@@ -14068,6 +14478,16 @@
       "date": "2026-12-16",
       "published": "2026-12-14",
       "title": "公告本公司受邀參加統一證券舉辦之法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3576-conference-2026-12-16-16b361629e",
+      "kind": "conference",
+      "code": "3576",
+      "name": "聯合再生",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加統一證券舉辦線上法人說明會",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14131,6 +14551,26 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-6504-conference-2026-12-16-4e61693795",
+      "kind": "conference",
+      "code": "6504",
+      "name": "南六",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加元大證券所舉辦之線上法說會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6585-conference-2026-12-16-8a7ba3527f",
+      "kind": "conference",
+      "code": "6585",
+      "name": "鼎基",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加國票綜合證券舉辦之法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-6776-conference-2026-12-16-37a0d33910",
       "kind": "conference",
       "code": "6776",
@@ -14141,6 +14581,26 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-6789-conference-2026-12-16-34c8837073",
+      "kind": "conference",
+      "code": "6789",
+      "name": "采鈺",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告本公司受邀參加機構投資人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6969-conference-2026-12-16-a46b82cd2e",
+      "kind": "conference",
+      "code": "6969",
+      "name": "成信實業*-創",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加富邦證券舉辦線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-7791-conference-2026-12-16-cd82ca3525",
       "kind": "conference",
       "code": "7791",
@@ -14148,6 +14608,16 @@
       "date": "2026-12-16",
       "published": "2026-12-14",
       "title": "公告本公司召開法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-8411-conference-2026-12-16-c0a8750d2f",
+      "kind": "conference",
+      "code": "8411",
+      "name": "福貞-KY",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "公告受邀參加德信綜合證券舉辦之法人說明會",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14267,6 +14737,16 @@
       "source": "TWSE"
     },
     {
+      "id": "TWSE-MOPS-3055-conference-2026-12-17-dd184859ea",
+      "kind": "conference",
+      "code": "3055",
+      "name": "蔚華科",
+      "date": "2026-12-17",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-3296-conference-2026-12-17-6bc8bf4fe4",
       "kind": "conference",
       "code": "3296",
@@ -14317,6 +14797,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-7631-conference-2026-12-17-4181d67824",
+      "kind": "conference",
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "date": "2026-12-17",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加臺灣證券交易所舉辦之創新板公司法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-7835-conference-2026-12-17-4181d67824",
       "kind": "conference",
       "code": "7835",
@@ -14338,6 +14828,16 @@
       "source": "TWSE"
     },
     {
+      "id": "TWSE-MOPS-8482-conference-2026-12-17-aa1be2e975",
+      "kind": "conference",
+      "code": "8482",
+      "name": "商億-KY",
+      "date": "2026-12-17",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加德信綜合證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-9911-conference-2026-12-17-69052bd93d",
       "kind": "conference",
       "code": "9911",
@@ -14345,6 +14845,16 @@
       "date": "2026-12-17",
       "published": "2026-12-07",
       "title": "公告本公司受邀參加凱基證券辦理第三季法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-9942-conference-2026-12-17-19f569394f",
+      "kind": "conference",
+      "code": "9942",
+      "name": "茂順",
+      "date": "2026-12-17",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14379,6 +14889,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-2612-conference-2026-12-18-cd82ca3525",
+      "kind": "conference",
+      "code": "2612",
+      "name": "中航",
+      "date": "2026-12-18",
+      "published": "2026-12-15",
+      "title": "公告本公司召開法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-3030-conference-2026-12-18-2456602088",
       "kind": "conference",
       "code": "3030",
@@ -14386,6 +14906,16 @@
       "date": "2026-12-18",
       "published": "2026-12-02",
       "title": "本公司受邀參加兆豐證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-3046-conference-2026-12-18-1491def634",
+      "kind": "conference",
+      "code": "3046",
+      "name": "建碁",
+      "date": "2026-12-18",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加台新綜合證券舉辦之線上法人說明會",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14460,6 +14990,16 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-4737-conference-2026-12-21-2d8d5db16e",
+      "kind": "conference",
+      "code": "4737",
+      "name": "華廣",
+      "date": "2026-12-21",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加台新證券舉辦之法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "EV-TWSE-5306-2026-12-21-0.00000000-1.24776200",
       "kind": "dividend",
       "code": "5306",
@@ -14478,6 +15018,16 @@
       "date": "2026-12-21",
       "published": "2026-12-08",
       "title": "公告本公司受邀參加凱基證券舉辦之2026年第三季法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-1455-conference-2026-12-22-1e93d82e55",
+      "kind": "conference",
+      "code": "1455",
+      "name": "集盛",
+      "date": "2026-12-22",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加國泰證券舉辦之法人說明會",
       "source": "TWSE t187ap04_L"
     },
     {
@@ -14531,6 +15081,26 @@
       "source": "TWSE t187ap04_L"
     },
     {
+      "id": "TWSE-MOPS-4540-conference-2026-12-22-303d9042e7",
+      "kind": "conference",
+      "code": "4540",
+      "name": "全球傳動",
+      "date": "2026-12-22",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加德信綜合證券舉辦之法人說明會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-6225-conference-2026-12-22-200aa588b9",
+      "kind": "conference",
+      "code": "6225",
+      "name": "天瀚",
+      "date": "2026-12-22",
+      "published": "2026-12-15",
+      "title": "本公司受邀參加凱基證券舉辦之法說會",
+      "source": "TWSE t187ap04_L"
+    },
+    {
       "id": "TWSE-MOPS-6753-conference-2026-12-22-a6d8c39ce4",
       "kind": "conference",
       "code": "6753",
@@ -14571,6 +15141,26 @@
       "stock": 0.0,
       "title": "除權息：現金 4.95 元/股、配股率 0.00%",
       "source": "TWSE"
+    },
+    {
+      "id": "TWSE-MOPS-4178-conference-2026-12-23-b06cca8f43",
+      "kind": "conference",
+      "code": "4178",
+      "name": "永笙-KY",
+      "date": "2026-12-23",
+      "published": "2026-12-15",
+      "title": "公告本公司舉辦115年第一次線上法說會事宜",
+      "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "TWSE-MOPS-4581-conference-2026-12-23-68b8f243d3",
+      "kind": "conference",
+      "code": "4581",
+      "name": "光隆精密-KY",
+      "date": "2026-12-23",
+      "published": "2026-12-15",
+      "title": "公告本公司受邀參加第一金證券舉辦之線上法人說明會",
+      "source": "TWSE t187ap04_L"
     },
     {
       "id": "TWSE-MOPS-6863-conference-2026-12-23-2d8d5db16e",
