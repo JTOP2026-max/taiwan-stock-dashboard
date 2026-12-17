@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 10:29:15",
+  "updated": "2026-12-18 00:56:00",
   "records": [
     {
       "date": "2026-07-22",
@@ -3910,6 +3910,50 @@
         "twse": true,
         "institutions": true,
         "taifexPC": true,
+        "taifexFutures": false,
+        "cnnFearGreed": true
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "updated": "2026-12-18 00:56:00",
+      "core": {
+        "idx": 38267.23,
+        "chg": 1400.71,
+        "pct": 3.8,
+        "volTrillion": 0.76,
+        "fut": null,
+        "futChg": null,
+        "basis": null
+      },
+      "inst": {
+        "total": 155.84484065,
+        "foreign": 0.0,
+        "trust": 195.12394699,
+        "dealer": -39.27910634
+      },
+      "pc": {
+        "trade": null,
+        "oi": null
+      },
+      "breadth": {
+        "up": 1051,
+        "down": 254
+      },
+      "taiwanSentiment": 61,
+      "cnnFearGreed": {
+        "score": 31.6857142857143,
+        "rating": "fear",
+        "timestamp": "2026-12-17T16:53:33+00:00",
+        "previousClose": 22.5714285714286,
+        "previousWeek": 24.4857142857143,
+        "previousMonth": 25.9505791505792
+      },
+      "fearGreed": 31.6857142857143,
+      "sources": {
+        "twse": true,
+        "institutions": true,
+        "taifexPC": false,
         "taifexFutures": false,
         "cnnFearGreed": true
       }
