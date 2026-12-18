@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17 21:23",
+  "updated": "2026-12-18 13:37",
   "trackingStart": "2026-08-18",
-  "count": 45,
+  "count": 46,
   "errors": [],
   "actions": [
     {
@@ -452,6 +452,16 @@
       "exDate": "2026-12-30",
       "stockRatio": 0.0,
       "cashDividend": 1.986552,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-2454-2027-01-05-0.00000000-24.50000000",
+      "market": "TWSE",
+      "code": "2454",
+      "name": "聯發科",
+      "exDate": "2027-01-05",
+      "stockRatio": 0.0,
+      "cashDividend": 24.5,
       "type": "息"
     }
   ]
