@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-21 13:53",
-  "count": 1351,
-  "errors": [],
+  "updated": "2026-12-21 23:43",
+  "count": 1352,
+  "errors": [
+    "tpex_actions: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+  ],
   "events": [
     {
       "kind": "dividend_policy",
@@ -14337,6 +14339,17 @@
       "published": "2026-12-14",
       "title": "本公司受邀參加中國信託綜合證券舉辦之線上法人說明會",
       "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "EV-TWSE-00907-2026-12-23-0.00000000-0.26800000",
+      "kind": "dividend",
+      "code": "00907",
+      "name": "永豐優息存股",
+      "date": "2026-12-23",
+      "cash": 0.268,
+      "stock": 0.0,
+      "title": "除權息：現金 0.27 元/股、配股率 0.00%",
+      "source": "TWSE"
     },
     {
       "id": "TWSE-MOPS-1516-conference-2026-12-23-8a7ba3527f",

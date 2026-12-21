@@ -1,8 +1,10 @@
 {
-  "updated": "2026-12-21 13:53",
+  "updated": "2026-12-21 23:43",
   "trackingStart": "2026-08-18",
-  "count": 11,
-  "errors": [],
+  "count": 12,
+  "errors": [
+    "tpex_actions: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+  ],
   "actions": [
     {
       "id": "TWSE-00728-2026-12-18-0.00000000-2.70600000",
@@ -52,6 +54,16 @@
       "exDate": "2026-12-21",
       "stockRatio": 0.0,
       "cashDividend": 1.247762,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00907-2026-12-23-0.00000000-0.26800000",
+      "market": "TWSE",
+      "code": "00907",
+      "name": "永豐優息存股",
+      "exDate": "2026-12-23",
+      "stockRatio": 0.0,
+      "cashDividend": 0.268,
       "type": "息"
     },
     {
