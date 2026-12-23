@@ -1,39 +1,9 @@
 {
-  "updated": "2026-12-23 14:14",
+  "updated": "2026-12-23 21:59",
   "trackingStart": "2026-08-18",
-  "count": 10,
+  "count": 7,
   "errors": [],
   "actions": [
-    {
-      "id": "TWSE-00713-2026-12-21-0.00000000-1.25000000",
-      "market": "TWSE",
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "exDate": "2026-12-21",
-      "stockRatio": 0.0,
-      "cashDividend": 1.25,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-1817-2026-12-21-0.00000000-1.80000000",
-      "market": "TWSE",
-      "code": "1817",
-      "name": "凱撒衛",
-      "exDate": "2026-12-21",
-      "stockRatio": 0.0,
-      "cashDividend": 1.8,
-      "type": "息"
-    },
-    {
-      "id": "TWSE-5306-2026-12-21-0.00000000-1.24776200",
-      "market": "TWSE",
-      "code": "5306",
-      "name": "桂盟",
-      "exDate": "2026-12-21",
-      "stockRatio": 0.0,
-      "cashDividend": 1.247762,
-      "type": "息"
-    },
     {
       "id": "TWSE-00907-2026-12-23-0.00000000-0.26800000",
       "market": "TWSE",

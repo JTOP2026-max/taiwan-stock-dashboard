@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 14:14",
-  "count": 1362,
+  "updated": "2026-12-23 21:59",
+  "count": 1359,
   "errors": [],
   "events": [
     {
@@ -13324,17 +13324,6 @@
       "source": "TWSE t187ap04_L"
     },
     {
-      "id": "EV-TWSE-00713-2026-12-21-0.00000000-1.25000000",
-      "kind": "dividend",
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "date": "2026-12-21",
-      "cash": 1.25,
-      "stock": 0.0,
-      "title": "除權息：現金 1.25 元/股、配股率 0.00%",
-      "source": "TWSE"
-    },
-    {
       "id": "TWSE-MOPS-1339-capital_increase-2026-12-21-515dcfd740",
       "kind": "capital_increase",
       "code": "1339",
@@ -13353,17 +13342,6 @@
       "published": "2026-12-21",
       "title": "代子公司百威登控股有限公司公告董事會\r\n決議不等比例減資退還股款事宜",
       "source": "TWSE t187ap04_L"
-    },
-    {
-      "id": "EV-TWSE-1817-2026-12-21-0.00000000-1.80000000",
-      "kind": "dividend",
-      "code": "1817",
-      "name": "凱撒衛",
-      "date": "2026-12-21",
-      "cash": 1.8,
-      "stock": 0.0,
-      "title": "除權息：現金 1.80 元/股、配股率 0.00%",
-      "source": "TWSE"
     },
     {
       "id": "TWSE-MOPS-2438-capital_increase-2026-12-21-6369cc261e",
@@ -13524,17 +13502,6 @@
       "published": "2026-12-21",
       "title": "本公司與東典光電科技股份有限公司進行股份交換合作案之重大\r\n訊息說明記者會\r\n新聞稿",
       "source": "TWSE t187ap04_L"
-    },
-    {
-      "id": "EV-TWSE-5306-2026-12-21-0.00000000-1.24776200",
-      "kind": "dividend",
-      "code": "5306",
-      "name": "桂盟",
-      "date": "2026-12-21",
-      "cash": 1.247762,
-      "stock": 0.0,
-      "title": "除權息：現金 1.25 元/股、配股率 0.00%",
-      "source": "TWSE"
     },
     {
       "id": "TWSE-MOPS-5906-capital_reduction-2026-12-21-808bb5e1df",
