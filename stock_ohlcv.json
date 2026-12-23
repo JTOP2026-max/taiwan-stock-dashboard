@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-23 00:07:33",
+  "updated": "2026-12-23 23:58:30",
   "stocks": {
     "2449": [
-      {
-        "date": "2025-11-26",
-        "open": 208.0,
-        "high": 218.0,
-        "low": 207.5,
-        "close": 212.0,
-        "volume": 31918651.0,
-        "market": "TWSE"
-      },
       {
         "date": "2025-11-27",
         "open": 215.0,
@@ -2341,18 +2332,18 @@
         "close": 170.0,
         "volume": 14914899.0,
         "market": "TWSE"
+      },
+      {
+        "date": "2026-12-23",
+        "open": 169.0,
+        "high": 170.5,
+        "low": 160.0,
+        "close": 162.5,
+        "volume": 14269790.0,
+        "market": "TWSE"
       }
     ],
     "2454": [
-      {
-        "date": "2025-11-26",
-        "open": 1220.0,
-        "high": 1300.0,
-        "low": 1215.0,
-        "close": 1300.0,
-        "volume": 12757928.0,
-        "market": "TWSE"
-      },
       {
         "date": "2025-11-27",
         "open": 1360.0,
@@ -4683,18 +4674,18 @@
         "close": 3730.0,
         "volume": 8101730.0,
         "market": "TWSE"
+      },
+      {
+        "date": "2026-12-23",
+        "open": 3730.0,
+        "high": 3760.0,
+        "low": 3505.0,
+        "close": 3510.0,
+        "volume": 8788093.0,
+        "market": "TWSE"
       }
     ],
     "3008": [
-      {
-        "date": "2025-11-26",
-        "open": 2165.0,
-        "high": 2225.0,
-        "low": 2165.0,
-        "close": 2215.0,
-        "volume": 327437.0,
-        "market": "TWSE"
-      },
       {
         "date": "2025-11-27",
         "open": 2225.0,
@@ -7025,18 +7016,18 @@
         "close": 4155.0,
         "volume": 854112.0,
         "market": "TWSE"
+      },
+      {
+        "date": "2026-12-23",
+        "open": 4155.0,
+        "high": 4205.0,
+        "low": 3845.0,
+        "close": 3845.0,
+        "volume": 1276768.0,
+        "market": "TWSE"
       }
     ],
     "3044": [
-      {
-        "date": "2025-11-26",
-        "open": 311.5,
-        "high": 312.0,
-        "low": 306.0,
-        "close": 307.5,
-        "volume": 2250552.0,
-        "market": "TWSE"
-      },
       {
         "date": "2025-11-27",
         "open": 311.5,
@@ -9367,9 +9358,162 @@
         "close": 502.0,
         "volume": 2154545.0,
         "market": "TWSE"
+      },
+      {
+        "date": "2026-12-23",
+        "open": 502.0,
+        "high": 510.0,
+        "low": 474.5,
+        "close": 476.5,
+        "volume": 3114586.0,
+        "market": "TWSE"
       }
     ],
     "6274": [
+      {
+        "date": "2025-11-04",
+        "open": 393.0,
+        "high": 411.0,
+        "low": 390.5,
+        "close": 395.0,
+        "volume": 31991.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-05",
+        "open": 379.0,
+        "high": 403.5,
+        "low": 378.5,
+        "close": 397.0,
+        "volume": 24614.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-06",
+        "open": 403.0,
+        "high": 405.0,
+        "low": 393.0,
+        "close": 397.5,
+        "volume": 17695.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-07",
+        "open": 394.0,
+        "high": 396.0,
+        "low": 378.5,
+        "close": 380.0,
+        "volume": 16371.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-10",
+        "open": 381.0,
+        "high": 389.5,
+        "low": 380.5,
+        "close": 384.0,
+        "volume": 8704.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-11",
+        "open": 389.0,
+        "high": 396.0,
+        "low": 377.0,
+        "close": 377.5,
+        "volume": 11865.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-12",
+        "open": 387.5,
+        "high": 415.0,
+        "low": 387.5,
+        "close": 407.0,
+        "volume": 32757.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-13",
+        "open": 403.0,
+        "high": 410.5,
+        "low": 396.0,
+        "close": 401.5,
+        "volume": 15215.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-14",
+        "open": 392.0,
+        "high": 405.0,
+        "low": 389.5,
+        "close": 397.5,
+        "volume": 11257.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-17",
+        "open": 404.5,
+        "high": 428.0,
+        "low": 404.5,
+        "close": 411.5,
+        "volume": 26545.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-18",
+        "open": 407.5,
+        "high": 418.0,
+        "low": 386.0,
+        "close": 387.0,
+        "volume": 19718.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-19",
+        "open": 390.5,
+        "high": 397.0,
+        "low": 384.0,
+        "close": 388.0,
+        "volume": 10911.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-20",
+        "open": 405.5,
+        "high": 423.0,
+        "low": 404.5,
+        "close": 416.0,
+        "volume": 23232.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-21",
+        "open": 398.0,
+        "high": 404.0,
+        "low": 387.0,
+        "close": 392.5,
+        "volume": 15829.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-24",
+        "open": 401.0,
+        "high": 407.0,
+        "low": 392.0,
+        "close": 396.5,
+        "volume": 12949.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2025-11-25",
+        "open": 412.0,
+        "high": 424.5,
+        "low": 405.0,
+        "close": 419.0,
+        "volume": 27602.0,
+        "market": "TPEX"
+      },
       {
         "date": "2025-11-26",
         "open": 424.5,
@@ -11565,162 +11709,9 @@
         "close": 800.0,
         "volume": 45983.0,
         "market": "TPEX"
-      },
-      {
-        "date": "2026-12-01",
-        "open": 808.0,
-        "high": 880.0,
-        "low": 800.0,
-        "close": 822.0,
-        "volume": 28102.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-02",
-        "open": 859.0,
-        "high": 861.0,
-        "low": 770.0,
-        "close": 784.0,
-        "volume": 19766.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-03",
-        "open": 792.0,
-        "high": 862.0,
-        "low": 789.0,
-        "close": 862.0,
-        "volume": 20747.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-04",
-        "open": 875.0,
-        "high": 879.0,
-        "low": 827.0,
-        "close": 828.0,
-        "volume": 23791.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-07",
-        "open": 760.0,
-        "high": 777.0,
-        "low": 746.0,
-        "close": 746.0,
-        "volume": 4050.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-08",
-        "open": 689.0,
-        "high": 720.0,
-        "low": 675.0,
-        "close": 693.0,
-        "volume": 15811.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-09",
-        "open": 684.0,
-        "high": 696.0,
-        "low": 626.0,
-        "close": 651.0,
-        "volume": 14437.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-10",
-        "open": 681.0,
-        "high": 716.0,
-        "low": 652.0,
-        "close": 663.0,
-        "volume": 18286.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-11",
-        "open": 601.0,
-        "high": 612.0,
-        "low": 597.0,
-        "close": 597.0,
-        "volume": 4156.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-14",
-        "open": 586.0,
-        "high": 595.0,
-        "low": 550.0,
-        "close": 565.0,
-        "volume": 14061.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-15",
-        "open": 555.0,
-        "high": 580.0,
-        "low": 530.0,
-        "close": 553.0,
-        "volume": 13499.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-16",
-        "open": 536.0,
-        "high": 575.0,
-        "low": 498.0,
-        "close": 570.0,
-        "volume": 4769.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-17",
-        "open": 608.0,
-        "high": 627.0,
-        "low": 606.0,
-        "close": 627.0,
-        "volume": 3852.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-18",
-        "open": 640.0,
-        "high": 642.0,
-        "low": 575.0,
-        "close": 576.0,
-        "volume": 4164.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-21",
-        "open": 587.0,
-        "high": 593.0,
-        "low": 576.0,
-        "close": 589.0,
-        "volume": 2374.0,
-        "market": "TPEX"
-      },
-      {
-        "date": "2026-12-22",
-        "open": 585.0,
-        "high": 604.0,
-        "low": 556.0,
-        "close": 565.0,
-        "volume": 2392.0,
-        "market": "TPEX"
       }
     ],
     "6510": [
-      {
-        "date": "2025-11-26",
-        "open": 1805.0,
-        "high": 1815.0,
-        "low": 1745.0,
-        "close": 1785.0,
-        "volume": 1169.0,
-        "market": "TPEX"
-      },
       {
         "date": "2025-11-27",
         "open": 1810.0,
@@ -14050,6 +14041,15 @@
         "low": 1880.0,
         "close": 1905.0,
         "volume": 699.0,
+        "market": "TPEX"
+      },
+      {
+        "date": "2026-12-23",
+        "open": 1875.0,
+        "high": 1890.0,
+        "low": 1715.0,
+        "close": 1715.0,
+        "volume": 818.0,
         "market": "TPEX"
       }
     ]
