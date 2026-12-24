@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 10:41:05",
+  "updated": "2026-12-25 01:26:43",
   "source": "CNN Fear & Greed",
   "records": [
     {
@@ -1254,7 +1254,12 @@
     },
     {
       "date": "2026-12-23",
-      "score": 48.74,
+      "score": 51.74,
+      "rating": "neutral"
+    },
+    {
+      "date": "2026-12-24",
+      "score": 54.49,
       "rating": "neutral"
     }
   ]
