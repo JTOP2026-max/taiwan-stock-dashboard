@@ -1,8 +1,10 @@
 {
-  "updated": "2026-12-25 21:59",
+  "updated": "2026-12-28 14:55",
   "trackingStart": "2026-08-18",
   "count": 7,
-  "errors": [],
+  "errors": [
+    "tpex_actions: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ],
   "actions": [
     {
       "id": "TWSE-00907-2026-12-23-0.00000000-0.26800000",
