@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 15:23",
-  "count": 1336,
+  "updated": "2026-12-29 23:11",
+  "count": 1337,
   "errors": [],
   "events": [
     {
@@ -14376,6 +14376,17 @@
       "published": "2026-11-04",
       "title": "本公司對子公司TIPO INTERNATIONAL CO., LTD.(SAMOA)之新增\r\n資金貸與金額達資金貸與及背書保證處理準則第二十二條第一項\r\n第三款規定公告",
       "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "EV-TWSE-6931-2027-01-18-0.00000000-0.12000000",
+      "kind": "dividend",
+      "code": "6931",
+      "name": "青松健康",
+      "date": "2027-01-18",
+      "cash": 0.12,
+      "stock": 0.0,
+      "title": "除權息：現金 0.12 元/股、配股率 0.00%",
+      "source": "TWSE"
     },
     {
       "id": "TWSE-MOPS-2412-conference-2027-01-29-76264647a7",

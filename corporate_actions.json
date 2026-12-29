@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29 15:23",
+  "updated": "2026-12-29 23:11",
   "trackingStart": "2026-08-18",
-  "count": 4,
+  "count": 5,
   "errors": [],
   "actions": [
     {
@@ -42,6 +42,16 @@
       "exDate": "2027-01-05",
       "stockRatio": 0.0,
       "cashDividend": 24.5,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-6931-2027-01-18-0.00000000-0.12000000",
+      "market": "TWSE",
+      "code": "6931",
+      "name": "青松健康",
+      "exDate": "2027-01-18",
+      "stockRatio": 0.0,
+      "cashDividend": 0.12,
       "type": "息"
     }
   ]
