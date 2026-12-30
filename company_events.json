@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-30 14:49",
-  "count": 1327,
-  "errors": [
-    "tpex_actions: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=30)"
-  ],
+  "updated": "2026-12-30 22:30",
+  "count": 1330,
+  "errors": [],
   "events": [
     {
       "kind": "dividend_policy",
@@ -14177,6 +14175,39 @@
       "published": "2026-12-24",
       "title": "公告本公司召開線上法人說明會",
       "source": "TWSE t187ap04_L"
+    },
+    {
+      "id": "EV-TWSE-00406A-2027-01-04-0.00000000-0.13800000",
+      "kind": "dividend",
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "date": "2027-01-04",
+      "cash": 0.138,
+      "stock": 0.0,
+      "title": "除權息：現金 0.14 元/股、配股率 0.00%",
+      "source": "TWSE"
+    },
+    {
+      "id": "EV-TWSE-00939-2027-01-04-0.00000000-0.15000000",
+      "kind": "dividend",
+      "code": "00939",
+      "name": "統一台灣高息動能",
+      "date": "2027-01-04",
+      "cash": 0.15,
+      "stock": 0.0,
+      "title": "除權息：現金 0.15 元/股、配股率 0.00%",
+      "source": "TWSE"
+    },
+    {
+      "id": "EV-TWSE-00984D-2027-01-04-0.00000000-0.08500000",
+      "kind": "dividend",
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "date": "2027-01-04",
+      "cash": 0.085,
+      "stock": 0.0,
+      "title": "除權息：現金 0.09 元/股、配股率 0.00%",
+      "source": "TWSE"
     },
     {
       "id": "EV-TWSE-2454-2027-01-05-0.00000000-24.50000000",

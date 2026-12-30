@@ -1,10 +1,8 @@
 {
-  "updated": "2026-12-30 14:48",
+  "updated": "2026-12-30 22:30",
   "trackingStart": "2026-08-18",
-  "count": 5,
-  "errors": [
-    "tpex_actions: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=30)"
-  ],
+  "count": 8,
+  "errors": [],
   "actions": [
     {
       "id": "TWSE-1707-2026-12-30-0.00000000-1.90000000",
@@ -34,6 +32,36 @@
       "exDate": "2026-12-30",
       "stockRatio": 0.0,
       "cashDividend": 1.986552,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00406A-2027-01-04-0.00000000-0.13800000",
+      "market": "TWSE",
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "exDate": "2027-01-04",
+      "stockRatio": 0.0,
+      "cashDividend": 0.138,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00939-2027-01-04-0.00000000-0.15000000",
+      "market": "TWSE",
+      "code": "00939",
+      "name": "統一台灣高息動能",
+      "exDate": "2027-01-04",
+      "stockRatio": 0.0,
+      "cashDividend": 0.15,
+      "type": "息"
+    },
+    {
+      "id": "TWSE-00984D-2027-01-04-0.00000000-0.08500000",
+      "market": "TWSE",
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "exDate": "2027-01-04",
+      "stockRatio": 0.0,
+      "cashDividend": 0.085,
       "type": "息"
     },
     {
